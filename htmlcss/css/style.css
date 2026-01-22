@@ -1,0 +1,313 @@
+p {
+    color:#000000;
+    font-size: 1.2em;
+    font-family: sans-serif;
+    }
+
+body {
+  background-image: url(../images/bg_brick.jpg);
+  background-repeat:repeat;
+  background-attachment:scroll;
+}
+    
+h1 {
+    font-family: ruthless_wreckin_oneregular, sans-serif;
+    font-size: 3.5em;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff, 0 0 40px #FF0070, 0 0 70px #FF0070, 0 0 80px #FF0070, 0 0 100px #FF0070, 0 0 150px #FF0070;
+    color: #000000!important;
+}
+
+h2 {
+    text-align: center;
+    font-family: the_battle_continuezregular, sans-serif;
+    font-size: 2em;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff, 0 0 40px #00FF58, 0 0 70px #00FF58, 0 0 80px #00FF58, 0 0 100px #00FF58, 0 0 150px #00FF58;
+}
+    
+h3 {
+    text-align: center;
+    font-family: the_battle_continuezregular, sans-serif;
+    font-size: 2em;
+}
+
+    
+ul {
+list-style-type:none;
+margin:0;
+padding:0;
+}
+
+
+li {
+    color:#046482;
+    font-size: 1.75em;
+    }
+
+footer {
+        position:fixed;
+         left:0px;
+         bottom:0px;
+        height:50px;
+        width:100%;
+        background-color: #7f8c8d;
+        opacity: 0.6;
+        border-top: solid;
+        border-color: #2c3e50;
+        }
+        
+        
+.logo {
+    position: relative;
+    float:left;
+    margin-left: 10%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+
+.navmain {
+    position: relative;
+    display: inline-block;
+    float:right;
+    margin-right: 5%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+    
+
+a:link,a:visited {
+color:#069dcc;
+text-decoration:none;
+}
+
+a:hover,a:active {
+color:#cc063a;
+text-decoration:underline;
+}
+
+li
+{
+display:inline;
+}
+
+social.li
+{
+display:inline;
+}
+
+.social {
+    float: right;
+    position: relative;
+    display: block;
+    margin-right: 5%;
+    margin-top: 10px;
+
+}
+
+social.a:link,social.a:visited
+{
+display:block;
+width:100px;
+font-weight:bold;
+text-align:center;
+padding:40px;
+text-decoration:none;
+}
+social.a:hover,social.a:active
+{
+background-color:transparent;
+}
+    
+.center {
+     text-align:center;
+     margin-left: auto;
+     margin-right: auto;
+     height: auto;
+     width: 960px;
+    margin-bottom: 50px;
+}
+
+.creds {
+     text-align:center;
+     margin-left: auto;
+     margin-right: auto;
+     height: auto;
+}
+
+div.creds img {
+        border: solid;
+        border-width: 5px;
+        margin: 25px;
+        border-color: #000000;
+}
+
+.copyright {
+    float: left;
+    color:#000000;
+    font-size: 1em;
+    font-style: italic;
+    margin-left: 3%;
+    }
+   
+ 
+div {
+    clear: both;
+ }
+ 
+.story {
+    width: 960px;
+    background-color: #ecf0f1;
+    opacity: 0.8;
+    padding: 15px;
+    padding-top: 35px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-top: 50px;
+    text-align: justify;
+    font-size: 1.2em;
+    box-shadow: 5px 5px 15px 30px #ecf0f1;
+    border-radius: 10px;
+-moz-column-count:3; /* Firefox */
+-webkit-column-count:3; /* Safari and Chrome */
+column-count:3;
+
+-moz-column-gap:40px; /* Firefox */
+-webkit-column-gap:40px; /* Safari and Chrome */
+column-gap:40px;
+
+-moz-column-rule:4px outset #FF0070; /* Firefox */
+-webkit-column-rule:4px outset #FF0070; /* Safari and Chrome */
+column-rule:4px outset #FF0070;
+}
+ 
+ 
+.col{
+    position: relative;
+    display: inline-block;
+    width: 25%;
+    height: 350px;  
+    margin-left: 6%;
+    margin-top: 100px;
+    margin-bottom: 150px;
+    background-color: #ecf0f1;
+    opacity: 0.8;
+    box-shadow:10px 10px 30px 30px #ecf0f1;
+    border-radius: 75px;
+    text-align: justify;
+    padding: 5px;
+    overflow: hidden;
+}
+
+
+#inabox {
+    float: left;
+    width:200px;
+    padding: 1ex 10px 0px 0px;
+}
+ 
+<!-- Polaroid gallery -->
+    ul.polaroids li { display: inline; }
+  	ul.polaroids a { background: #fff; display: inline; float: left; margin: 0 0 27px 30px; width: auto; padding: 10px 10px 15px; text-align: center; font-family: "Marker Felt", sans-serif; text-decoration: none; color: #333; font-size: 18px; -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.25); -moz-box-shadow: 0 3px 6px rgba(0,0,0,.25); -webkit-transform: rotate(-2deg); -webkit-transition: -webkit-transform .15s linear; -moz-transform: rotate(-2deg); }
+    ul.polaroids li {
+      padding-left: 0;
+    }
+    @media screen and (max-width: 768px) { ul.polaroids li a { margin-left: 0; } 
+    }
+		ul.polaroids img { display: block; width: 190px; margin-bottom: 20px; }
+		ul.polaroids a:after { content: attr(title); }
+		
+		ul.polaroids li:nth-child(even) a { -webkit-transform: rotate(2deg);  -moz-transform: rotate(2deg); }
+		ul.polaroids li:nth-child(3n) a { -webkit-transform: none; position: relative; top: -5px;  -moz-transform: none; }
+		ul.polaroids li:nth-child(5n) a { -webkit-transform: rotate(5deg); position: relative; right: 5px;  -moz-transform: rotate(5deg); }
+		ul.polaroids li:nth-child(8n) a { position: relative; right: 5px; top: 8px; }
+		ul.polaroids li:nth-child(11n) a { position: relative; left: -5px; top: 3px; }
+		
+		ul.polaroids li.messy a { margin-top: -400px; position: relative; left: 160px; }
+		
+		ul.polaroids li a:hover { -webkit-transform: scale(1.25); -moz-transform: scale(1.25); -webkit-box-shadow: 0 3px 6px rgba(0,0,0,.5); -moz-box-shadow: 0 3px 6px rgba(0,0,0,.5); position: relative; z-index: 10000; }
+                
+        ul.polaroidz li { display: inline; }
+  	ul.polaroidz a { background: #fff; display: inline; float: left; margin: 0 0 27px 30px; width: auto; padding: 10px 10px 15px; text-align: center; font-family: "the_battle_continuezregular", sans-serif; text-decoration: none; color: #333; font-size: 30px; -webkit-box-shadow: 0 3px 6px rgba(0,0,0,.25); -moz-box-shadow: 0 3px 6px rgba(0,0,0,.25); -webkit-transform: rotate(-2deg); -webkit-transition: -webkit-transform .15s linear; -moz-transform: rotate(-2deg); }
+    ul.polaroidz li { padding-left: 0; }
+ 
+   <!-- Polaroid gallery menu -->  
+    @media screen and (max-width: 768px) {ul.polaroidz li a {margin-left: 0; } 
+    }
+		ul.polaroidz img { display: block; width: 380px; margin-bottom: 40px; }
+		ul.polaroidz a:after { content: attr(title); }
+		
+		ul.polaroidz li:nth-child(even) a { -webkit-transform: rotate(2deg);  -moz-transform: rotate(2deg); }
+		ul.polaroidz li:nth-child(3n) a { -webkit-transform: none; position: relative; top: -5px;  -moz-transform: none; }
+		
+		ul.polaroidz li a:hover { -webkit-transform: scale(1.1); -moz-transform: scale(1.1); -webkit-box-shadow: 0 12px 24px rgba(0,0,0,.5); -moz-box-shadow: 0 12px 24px rgba(0,0,0,.5); position: relative; z-index: 10000; }
+                
+                
+#gallerymenu {
+    position: relative;
+    margin-left: 25%;
+    margin-right: auto;
+    margin-top: 10%;
+}
+
+ <!-- end Polaroid gallery -->
+ 
+  <!-- contact form -->
+  
+form {
+   font-family: Arial, Verdana, sans-serif;
+   color: #000000;
+   background-color: #ffffff;
+   }
+   
+input {
+   border-bottom: 1px dotted #000000;
+   border-top: none;
+   border-right: none;
+   border-left: none;
+   padding: 5px;
+   width: 60%;
+   margin-bottom: 20px;
+   }
+   
+input:focus {
+   border: 1px dotted #000000;
+   outline: none;
+   }
+   
+input#submit {
+   color: #000000;
+   background-color: #FF0070;
+   border: none;
+   border-radius: 5px;
+   width: 80px;
+   }
+input#submit:hover {
+   color: #ffffff;
+   background-color: #FF00DE;
+   }
+   
+fieldset {
+   width: 35%;
+    background-color: #ffffff;
+    opacity: 0.8;
+   border: 1px solid #dcdcdc;
+   border-radius: 30px;
+   padding: 20px;
+   text-align: auto;
+   position: relative;
+    margin-right: auto;
+   margin-left: auto;
+   }
+   
+legend {
+   background-color: #efefef;
+   border: 1px solid #000000;
+   border-radius: 30px;
+   padding: 10px 20px;
+   text-align: left;
+   text-transform: uppercase;
+   }
+
+   
+     <!-- contact form -->
